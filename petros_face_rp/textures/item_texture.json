@@ -1,0 +1,9 @@
+{
+  "resource_pack_name": "petros_face_rp",
+  "texture_name": "atlas.items",
+  "texture_data": {
+    "petros_face_spawn_egg": {
+      "textures": ["textures/items/petros_face_spawn_egg"]
+    }
+  }
+}

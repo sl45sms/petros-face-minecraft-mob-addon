@@ -11,6 +11,11 @@
       "geometry": {
         "default": "geometry.petros_face"
       },
+      "spawn_egg": {
+        "texture": "petros_face_spawn_egg",
+        "base_color": "#8E6E53",
+        "overlay_color": "#F4C542"
+      },
       
       "render_controllers": [ "controller.render.petros_face" ]
     }
