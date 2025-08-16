@@ -1,8 +1,8 @@
 {
   "format_version": 2,
   "header": {
-    "name": "Petros Face - Resources",
-    "description": "Model, textures, and animations for Petros Face",
+  "name": "pack.name.petros_face_rp",
+  "description": "pack.description.petros_face_rp",
     "uuid": "3B7C7D67-EB8C-4B81-824A-D71FB143F31B",
     "version": [1, 0, 0],
     "min_engine_version": [1, 20, 0]
