@@ -16,3 +16,8 @@ echo "Packaging Resource Pack..."
 (cd petros_face_rp && zip -r ../PetrosFace_Resources.mcpack .)
 
 echo "Done! Created PetrosFace_Behavior.mcpack and PetrosFace_Resources.mcpack"
+
+# create a .mcaddon also
+echo "Packaging .mcaddon file..."
+zip -r ../PetrosFace.mcaddon PetrosFace_Behavior.mcpack PetrosFace_Resources.mcpack
+echo "Done! Created PetrosFace.mcaddon"
