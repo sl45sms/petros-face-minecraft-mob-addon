@@ -1,6 +1,6 @@
-pack.name=Πρόσωπο Πέτρου - Πόροι
-pack.description=Μοντέλο, υφές και animations για το Πρόσωπο Πέτρου
-pack.name.petros_face_rp=Πρόσωπο Πέτρου - Πόροι
-pack.description.petros_face_rp=Μοντέλο, υφές και animations για το Πρόσωπο Πέτρου
+pack.name=Πρόσωπο Πέτρου - Συμπεριφορά
+pack.description=Παθητικό, εξημερώσιμο πακέτο συμπεριφοράς για το Πρόσωπο Πέτρου
+pack.name.petros_face_bp=Πρόσωπο Πέτρου - Συμπεριφορά
+pack.description.petros_face_bp=Παθητικό, εξημερώσιμο πακέτο συμπεριφοράς για το Πρόσωπο Πέτρου
+item.spawn_egg.entity.petros:petros_face.name=Πρόσωπο Πέτρου
 
-entity.petros:petros_face.name=Πρόσωπο Πέτρου
