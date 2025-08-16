@@ -32,4 +32,4 @@ echo "Syncing Resource Pack to development folder..."
 rsync -av --delete "./$RP_FOLDER_NAME/" "$DEST_RP_PATH"
 
 echo "Synchronization complete."
-echo "Restart Minecraft to see
+echo "Tip: If Minecraft is running, fully quit and relaunch to reload development packs."
