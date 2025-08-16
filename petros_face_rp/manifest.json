@@ -1,0 +1,23 @@
+{
+  "format_version": 2,
+  "header": {
+    "name": "Petros Face - Resources",
+    "description": "Model, textures, and animations for Petros Face",
+    "uuid": "3B7C7D67-EB8C-4B81-824A-D71FB143F31B",
+    "version": [1, 0, 0],
+    "min_engine_version": [1, 20, 0]
+  },
+  "modules": [
+    {
+      "type": "resources",
+      "uuid": "E0FEF6D8-2DD2-4BAA-825F-547C73E9B695",
+      "version": [1, 0, 0]
+    }
+  ],
+  "dependencies": [
+    {
+      "uuid": "0642B99F-3A72-48DE-B4BC-950E96852480",
+      "version": [1, 0, 0]
+    }
+  ]
+}

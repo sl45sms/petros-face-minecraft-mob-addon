@@ -1,0 +1,25 @@
+{
+  "format_version": "1.20.50",
+  "minecraft:client_entity": {
+    "description": {
+      "identifier": "petros:petros_face",
+      "materials": { "default": "entity_alphatest" },
+      "textures": {
+        "default": "textures/entity/petros_face",
+        "tamed": "textures/entity/petros_face_tamed"
+      },
+      "geometry": {
+        "default": "geometry.petros_face"
+      },
+      "animations": {
+        "walk": "animation.petros_face.walk"
+      },
+      "scripts": {
+        "animate": [
+          { "walk": "query.is_moving" }
+        ]
+      },
+      "render_controllers": [ "controller.render.petros_face" ]
+    }
+  }
+}

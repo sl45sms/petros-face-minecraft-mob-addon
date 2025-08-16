@@ -1,0 +1,12 @@
+{
+  "format_version": "1.20.50",
+  "render_controllers": {
+    "controller.render.petros_face": {
+      "geometry": "Geometry.default",
+      "materials": [ { "*": "Material.default" } ],
+      "textures": [
+        "query.is_tamed ? Texture.tamed : Texture.default"
+      ]
+    }
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "format_version": "1.12.0",
+  "minecraft:geometry": [
+    {
+      "description": {
+        "identifier": "geometry.petros_face",
+        "texture_width": 64,
+        "texture_height": 64,
+        "visible_bounds_width": 2.0,
+        "visible_bounds_height": 1.0,
+        "visible_bounds_offset": [0, 0.5, 0]
+      },
+      "bones": [
+        {
+          "name": "body",
+          "pivot": [0, 8, 0],
+          "cubes": [
+            { "origin": [-8, 7, -8], "size": [16, 2, 16], "uv": [0, 0] }
+          ]
+        },
+        { "name": "leg_fl", "parent": "body", "pivot": [6, 8, -6], "cubes": [ { "origin": [6, 7, -6], "size": [1, 6, 1], "uv": [0, 18] } ] },
+        { "name": "leg_fr", "parent": "body", "pivot": [-6, 8, -6], "cubes": [ { "origin": [-7, 7, -6], "size": [1, 6, 1], "uv": [4, 18] } ] },
+        { "name": "leg_ml", "parent": "body", "pivot": [7, 8, 0], "cubes": [ { "origin": [7, 7, 0], "size": [1, 6, 1], "uv": [8, 18] } ] },
+        { "name": "leg_mr", "parent": "body", "pivot": [-7, 8, 0], "cubes": [ { "origin": [-8, 7, 0], "size": [1, 6, 1], "uv": [12, 18] } ] },
+        { "name": "leg_bl", "parent": "body", "pivot": [6, 8, 6], "cubes": [ { "origin": [6, 7, 6], "size": [1, 6, 1], "uv": [16, 18] } ] },
+        { "name": "leg_br", "parent": "body", "pivot": [-6, 8, 6], "cubes": [ { "origin": [-7, 7, 6], "size": [1, 6, 1], "uv": [20, 18] } ] },
+        { "name": "leg_m2l", "parent": "body", "pivot": [0, 8, 7], "cubes": [ { "origin": [0, 7, 7], "size": [1, 6, 1], "uv": [24, 18] } ] },
+        { "name": "leg_m2r", "parent": "body", "pivot": [0, 8, -7], "cubes": [ { "origin": [-1, 7, -8], "size": [1, 6, 1], "uv": [28, 18] } ] }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "format_version": "1.8.0",
+  "animations": {
+    "animation.petros_face.walk": {
+      "loop": true,
+      "bones": {
+        "leg_fl": { "rotation": [0, 0, "math.sin(query.time * 10.0) * 20.0"] },
+        "leg_br": { "rotation": [0, 0, "math.sin(query.time * 10.0) * 20.0"] },
+        "leg_fr": { "rotation": [0, 0, "math.sin(query.time * 10.0 + 3.1415) * 20.0"] },
+        "leg_bl": { "rotation": [0, 0, "math.sin(query.time * 10.0 + 3.1415) * 20.0"] },
+        "leg_ml": { "rotation": [0, 0, "math.sin(query.time * 10.0 + 1.5707) * 20.0"] },
+        "leg_mr": { "rotation": [0, 0, "math.sin(query.time * 10.0 + 4.7123) * 20.0"] },
+        "leg_m2l": { "rotation": [0, 0, "math.sin(query.time * 10.0 + 0.7853) * 20.0"] },
+        "leg_m2r": { "rotation": [0, 0, "math.sin(query.time * 10.0 + 3.9269) * 20.0"] }
+      }
+    }
+  }
+}
