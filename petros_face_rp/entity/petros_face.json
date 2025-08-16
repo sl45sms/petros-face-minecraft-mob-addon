@@ -11,14 +11,7 @@
       "geometry": {
         "default": "geometry.petros_face"
       },
-      "animations": {
-        "walk": "animation.petros_face.walk"
-      },
-      "scripts": {
-        "animate": [
-          { "walk": "query.is_moving" }
-        ]
-      },
+      
       "render_controllers": [ "controller.render.petros_face" ]
     }
   }
